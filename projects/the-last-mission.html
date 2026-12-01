@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:title" content="Devourer | Goh Shao Hang" />
+    <meta
+      property="og:description"
+      content="A narrative driven FPS campaign set in a dystopian near-future."
+    />
+    <meta
+      property="og:image"
+      content="https://goh-shao-hang.github.io/images/the-last-mission-thumb.png"
+    />
+    <meta
+      property="og:url"
+      content="https://goh-shao-hang.github.io/projects/the-last-mission.html"
+    />
+    <link rel="icon" type="image/png" href="../favicon.png" />
+    <title>The Last Mission</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="../index.html">
+        <img
+          class="logo"
+          src="../images/GamecellsBannerAnimatedTrimmed.gif"
+          alt="Logo of Gamecells"
+        />
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <div class="project-header">
+        <div class="breadcrumb">
+          <a href="../index.html#projects">&larr; Back to projects</a>
+        </div>
+        <h1 class="project-title">The Last Mission</h1>
+      </div>
+      <section id="demo-video">
+        <h2>Demo Video</h2>
+        <iframe
+          width="560"
+          height="315"
+          src="https://www.youtube.com/embed/XicVcLcd4GY"
+          title="The Last Mission Demo Video"
+          allow="
+            accelerometer;
+            autoplay;
+            clipboard-write;
+            encrypted-media;
+            gyroscope;
+            picture-in-picture;
+            web-share;
+          "
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </section>
+      <section id="project-overview">
+        <h2>Project Overview</h2>
+        <p class="project-description">
+          The Last Mission is a PvE shooter campaign built in a near-future
+          (2042) setting, created for my Advanced Mission Design module as a
+          three-level group project. You play as Rosen Edelgard, a retired
+          soldier turned mercenary, who hunts down the man behind his former
+          comrades&rsquo; deaths. I wrote the entire story and designed Level 3,
+          &ldquo;Factory in the Mountain&rdquo;: a multi-floor infiltration of a
+          hidden weapons factory that ends in a boss fight and a final
+          sacrifice.
+        </p>
+        <div class="tools-and-roles">
+          <div class="project-detail-box">
+            <h3>Tools</h3>
+            <ul>
+              <li>Unreal Engine</li>
+              <li>Excalidraw</li>
+              <li>Google Docs</li>
+            </ul>
+          </div>
+          <div class="project-detail-box">
+            <h3>Roles</h3>
+            <ul>
+              <li>Narrative Design</li>
+              <li>Level Design</li>
+              <li>Combat Design</li>
+              <li>Technical Design</li>
+              <li>Visual Effects</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="design-breakdown">
+        <h2>Design Breakdown</h2>
+        <div class="pairs">
+          <div class="pair">
+            <div class="pair-media">
+              <figure>
+                <a
+                  href="../images/the-last-mission/excalidraw-1.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/excalidraw-1.png"
+                    alt="Diagram showcasing positive feedback loop"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+              <figure>
+                <a
+                  href="../images/the-last-mission/excalidraw-2.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/excalidraw-2.png"
+                    alt="Diagram showcasing positive feedback loop"
+                    loading="lazy"
+                  />
+                </a>
+                <figcaption>Excalidraw Top Down Plan Example</figcaption>
+              </figure>
+            </div>
+            <div class="pair-text">
+              <h3>Goals</h3>
+              <p>
+                My goal is to design a level where the dialogue and environment
+                shows the player everything they need to know without spelling
+                them outright (eg. this is a secret factory producing a
+                dangerous weapon, and Rosen's goal is to find out what it is and
+                stop Kruger from finishing it).
+              </p>
+              <p>
+                After identifying the key elements and narrative points, I first
+                drafted out the environment in Excalidraw, before blocking out
+                the level geometry in Unreal Engine. Each room is designed to
+                not only have a gameplay purpose, but also a real identity, eg.
+                a furnace, warehouse, testing grounds, which doesn't need a
+                label on them yet the player can tell their purpose at a glance.
+              </p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="pair-media">
+              <figure>
+                <a
+                  href="../images/the-last-mission/moodboard.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/moodboard.png"
+                    alt="Diagram showcasing positive feedback loop"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+            </div>
+            <div class="pair-text">
+              <h3>Moodboard and Color Palette</h3>
+              <p>
+                The level is set in a secret weapons factory hidden in the
+                mountains, so I wanted to convey a sense of secrecy and danger.
+                The outdoor sections are white and grey, with a cold and sterile
+                feel, while the indoor sections are dark and industrial, with
+                warm orange lighting to convey the heat of the furnaces.
+              </p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="pair-media">
+              <figure>
+                <a
+                  href="../images/the-last-mission/environmental-storytelling-1.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/environmental-storytelling-1.png"
+                    alt="First diagram showcasing environmental storytelling"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+              <figure>
+                <a
+                  href="../images/the-last-mission/environmental-storytelling-2.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/environmental-storytelling-2.png"
+                    alt="Second diagram showcasing environmental storytelling"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+            </div>
+            <div class="pair-text">
+              <h3>Environmental Storytelling</h3>
+              <p>
+                To achieve my goal of showing than telling, I mainly used 2
+                types of environmental storytelling.
+              </p>
+              <p>
+                The first is a chain of events: trolleys, elevators and the
+                aiming range follow the enemy drones from manufacture to export
+                to testing. This tells the player that the factory has a
+                production line creating the very enemies they are fighting.
+              </p>
+              <p>
+                The second is characterization. The Mastermind room never says
+                whose it is. The cameras suggest paranoia and control, books
+                suggest a strategist (and perhaps a conspiracist), and the red
+                lighting reads as evil and dangerous, with a keycard left on the
+                table seemingly left in a hurry that the player ultimately uses
+                to get to Kruger.
+              </p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="pair-media">
+              <figure>
+                <a
+                  href="../images/the-last-mission/flow-control.jpeg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/flow-control.jpeg"
+                    alt="First diagram showcasing flow control"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+            </div>
+            <div class="pair-text">
+              <h3>Pacing and Flow</h3>
+              <p>
+                To avoid exhausting the player through repeated combat sessions
+                or boring them with long stretches of exploration, I designed
+                the level to alternate between sections of different intensity.
+              </p>
+              <p>
+                Low-intensity rooms give the player a breather after
+                high-intensity sections such as combat and puzzles, or build
+                anticipation. For example, the final corridor before the boss is
+                dark and ominously silent. During playtests, every player who
+                entered this corridor said they expected incoming danger, even
+                though nothing in it can hurt them. That was the tension I
+                wanted before the boss.
+              </p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="pair-media">
+              <figure>
+                <a
+                  href="../images/the-last-mission/breadcrumbing-1.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/breadcrumbing-1.png"
+                    alt="Diagram showcasing guiding with lighting and color"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+              <figure>
+                <a
+                  href="../images/the-last-mission/breadcrumbing-2.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/breadcrumbing-2.png"
+                    alt="Diagram showcasing breadcrumbing with enemy placement"
+                    loading="lazy"
+                  />
+                </a>
+              </figure>
+            </div>
+            <div class="pair-text">
+              <h3>Guiding the Player (Breadcrumbs)</h3>
+              <p>
+                To guide the player through the level without explicitly telling
+                them where to go, I used lighting, color, and even enemies to
+                subconsciously guide the player towards their objective.
+              </p>
+              <p>
+                Enemies are not just obstacles to the player, but also a tool to
+                guide them through the level. The second diagram shows an
+                example of how I guided the player using enemies as breadcrumbs
+                through the elevator hub using enemy placement.
+              </p>
+              <p class="note">
+                Depending on game style, a trail of floating coins can do the
+                same job!
+              </p>
+            </div>
+          </div>
+          <div class="pair">
+            <div class="pair-media">
+              <figure>
+                <a
+                  href="../images/the-last-mission/dialogue-1.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/dialogue-1.png"
+                    alt="First diagram showcasing dialogue design"
+                    loading="lazy"
+                  />
+                </a>
+                <figcaption>Mercenary Banter</figcaption>
+              </figure>
+              <figure>
+                <a
+                  href="../images/the-last-mission/dialogue-2.png"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <img
+                    src="../images/the-last-mission/dialogue-2.png"
+                    alt="Second diagram showcasing dialogue design"
+                    loading="lazy"
+                  />
+                </a>
+                <figcaption>Kruger's Final Monologue</figcaption>
+              </figure>
+            </div>
+            <div class="pair-text">
+              <h3>Dialogue Design</h3>
+              <p>
+                I wanted to avoid the common pitfall of having the player learn
+                the story through long exposition or text boxes. Instead, I
+                wanted to use dialogue to show the player what is happening in
+                the world and what NPCs think about it.
+              </p>
+              <p>
+                This is why rather than having text to tell the player what
+                Kruger's master plan is, I wrote a banter between two
+                mercenaries which does both things: it shows the player that
+                Kruger is building a giant robot, while characterizing both
+                mercenaries (one feels disturbed, while the other is pragmatic).
+              </p>
+              <p>
+                Kruger's final monologue similarly. Instead of having him repeat
+                the plan that the player has already inferred, he reacts to the
+                AMD's destruction and arrogantly states his next goals as Rosen
+                is bleeding out. The player's victory suddenly feels incomplete,
+                which pushes them toward the only way to end it: taking Kruger
+                down with them.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+          <figure>
+            <a
+              href="../images/the-last-mission/screenshot-1.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../images/the-last-mission/screenshot-1.jpeg"
+                alt="Concept Art of Flos"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <figure>
+            <a
+              href="../images/the-last-mission/screenshot-2.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../images/the-last-mission/screenshot-2.jpeg"
+                alt="Concept Art of Violet (Antagonist)"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <figure>
+            <a
+              href="../images/the-last-mission/screenshot-3.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../images/the-last-mission/screenshot-3.jpeg"
+                alt="Concept Art of Voiceless"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <figure>
+            <a
+              href="../images/the-last-mission/screenshot-4.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../images/the-last-mission/screenshot-4.jpeg"
+                alt="Concept Art of Voiceless"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <figure>
+            <a
+              href="../images/the-last-mission/screenshot-5.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../images/the-last-mission/screenshot-5.jpeg"
+                alt="Concept Art of Voiceless"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <figure>
+            <a
+              href="../images/the-last-mission/screenshot-6.jpeg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                src="../images/the-last-mission/screenshot-6.jpeg"
+                alt="Concept Art of Voiceless"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+        </div>
+      </section>
+      <section id="links">
+        <h2>Links and Documents</h2>
+        <div class="link-buttons">
+          <a
+            class="btn-link"
+            href="https://drive.google.com/file/d/1iBoE2BjE5sHxK_EssXuVcp-aWGVhikHm/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Pre-Production Document</a
+          >
+          <a
+            class="btn-link"
+            href="https://excalidraw.com/#json=E2WAREdlOAjejVIJQAxt0,8N6mkicRvc_iGdIRPn3Eyw"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Excalidraw Top Down Plan</a
+          >
+          <a
+            class="btn-link"
+            href="https://drive.google.com/file/d/1HN8M3mqaQNGc4DH5-pKH9228FpBaF0Sj/view?usp=drive_link"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Play the Game</a
+          >
+        </div>
+        <p class="note">
+          Level 1 was designed by Boyang Qi and Level 2 by Qiufei Tao, along
+          with their respective parts of the pre-production document.
+        </p>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:seanmaxgoh@gmail.com">seanmaxgoh@gmail.com</a>
+      </p>
+      <p>
+        LinkedIn:
+        <a
+          href="https://www.linkedin.com/in/goh-shao-hang"
+          target="_blank"
+          rel="noopener noreferrer"
+          >linkedin.com/in/goh-shao-hang</a
+        >
+      </p>
+      <p id="copyright">
+        &copy; Made with HTML, CSS and JavaScript by Goh Shao Hang. All rights
+        reserved.
+      </p>
+    </footer>
+    <script src="../scripts/hamburger.js"></script>
+    <script src="../scripts/motion.js"></script>
+    <!-- Cloudflare Web Analytics -->
+    <script
+      type="module"
+      src="https://static.cloudflareinsights.com/beacon.min.js"
+      data-cf-beacon='{"token": "64c9b48ee6d34dce850025bd3eb6d81f"}'
+    ></script>
+    <!-- End Cloudflare Web Analytics -->
+  </body>
+</html>
